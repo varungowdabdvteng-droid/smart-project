@@ -1,0 +1,155 @@
+/* Shared Authentication Styles */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    background: #ffffff;
+    color: #333;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+    position: relative;
+}
+
+.auth-nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 4rem;
+    z-index: 10;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: #64748b;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #26a69a;
+}
+
+.auth-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    position: relative;
+    z-index: 5;
+}
+
+.auth-form-box {
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-input-wrapper {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.auth-input-icon {
+    position: absolute;
+    left: 1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #26a69a;
+    opacity: 0.6;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 1.25rem 1.25rem 1.25rem 3.5rem;
+    background: #fdfdfd;
+    border: 1px solid #f0f0f0;
+    border-radius: 50px;
+    font-size: 1rem;
+    color: #333;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    transition: all 0.3s ease;
+}
+
+.auth-input:focus {
+    border-color: #26a69a;
+    box-shadow: 0 4px 20px rgba(38, 166, 154, 0.1);
+    outline: none;
+}
+
+.auth-submit-btn {
+    margin-top: 2rem;
+    padding: 1rem 3rem;
+    background: #4db6ac;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(77, 182, 172, 0.3);
+    transition: all 0.3s ease;
+}
+
+.auth-submit-btn:hover {
+    background: #26a69a;
+    transform: translateY(-2px);
+}
+
+.auth-graphic {
+    flex: 1.2;
+    background: #e0f2f1;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+    .auth-graphic {
+        display: flex;
+    }
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    padding: 1rem 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ccc;
+    cursor: pointer;
+    position: relative;
+}
+
+.toggle-btn.active {
+    color: #26a69a;
+}
+
+.toggle-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #26a69a;
+}
+
+.form-toggle {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    border-bottom: 2px solid #f0f0f0;
+}

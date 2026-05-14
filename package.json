@@ -1,0 +1,27 @@
+{
+  "name": "smart-life-management-system",
+  "version": "1.0.0",
+  "description": "Smart Life Management System - Full Stack DBMS Project",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev-backend": "cd backend && npm run dev",
+    "dev-frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\"",
+    "db-init": "cd backend && node init-db.js",
+    "db-health": "cd backend && node check-health.js",
+    "db-seed": "cd backend && node seed.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "productivity",
+    "management",
+    "fullstack",
+    "mysql",
+    "react",
+    "nodejs"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
