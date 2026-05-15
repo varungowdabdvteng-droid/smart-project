@@ -23,11 +23,12 @@ A premium, full-stack DBMS productivity suite designed to help you manage every 
 - **Security**: JWT Authentication, Bcrypt password hashing.
 - **Design**: Custom Glassmorphism System, CSS Variables, Responsive Media Queries.
 
-## 🚀 Getting Started
+## 🔗 Quick Access (Local Development)
+- **Frontend App**: [http://localhost:5173](http://localhost:5173)
+- **Backend API**: [http://localhost:5000](http://localhost:5000)
 
-### Local Hosting Links
-- **Frontend (App)**: [http://localhost:5173](http://localhost:5173)
-- **Backend (API)**: [http://localhost:5000](http://localhost:5000)
+> [!TIP]
+> Ensure both the backend and frontend servers are running to experience the full functionality of the SmartLife Management System.
 
 ### 1. Prerequisites
 - Node.js (v18+)
